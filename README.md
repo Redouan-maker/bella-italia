@@ -1,16 +1,41 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Bella Italia
 
-Currently, two official plugins are available:
+## Beschrijving
+Bella Italia is een restaurantwebsite waarmee klanten
+de menukaart kunnen bekijken en een account kunnen maken.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Gebruikte technieken
+- React
+- JavaScript
+- HTML
+- CSS
+- Supabase
+- Git en GitHub
 
-## React Compiler
+## Functionaliteiten stap 1
+- Homepage
+- Menukaart uit de database
+- Registreren
+- Inloggen
+- Uitloggen
+- Gebruikersrollen
+- Verschillende dashboards
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Gebruikersrollen
+- Customer: klant
+- Kitchen: keukenmedewerker
+- Courier: bezorger
+- Admin: beheerder
 
-## Expanding the ESLint configuration
+## Database
+Supabase wordt gebruikt om gebruikers en gerechten op te slaan.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installatie
+1. Download het project.
+2. Voer npm install uit.
+3. Maak een .env bestand met je Supabase-gegevens.
+4. Voer npm run dev uit.
+
+## Ontwikkeling
+Dit project wordt ontwikkeld in vijf stappen.
